@@ -1,0 +1,11 @@
+{
+  "name": "dev-trends-marketplace",
+  "owner": { "name": "Hira7388" },
+  "plugins": [
+    {
+      "name": "dev-trends",
+      "source": "./",
+      "description": "GitHub Trending과 Hacker News 상위 5개씩을 한국어로 요약하고, 선택적으로 카카오톡 나와의 채팅으로 보낸다."
+    }
+  ]
+}
