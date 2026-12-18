@@ -1,0 +1,15 @@
+{
+  "description": "하루 첫 세션에서 개발 트렌드 브리핑을 먼저 보여 주도록 Claude에게 지시한다 (DEV_TRENDS_DAILY=1일 때만)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/session-start.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

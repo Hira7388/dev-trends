@@ -1,6 +1,6 @@
 {
   "name": "dev-trends",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "「/dev-trends」: GitHub Trending과 Hacker News 상위 5개씩을 읽어 한국어로 요약한다. PlayMCP 카카오톡이 연결돼 있으면 나와의 채팅으로도 보낸다.",
   "author": { "name": "Hira7388" }
 }
